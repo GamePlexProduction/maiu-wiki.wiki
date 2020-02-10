@@ -1,4 +1,4 @@
-<h1 align="center">Discord Bot Dashboard</h1>
+<h1 align="center">Bot Miau/h1>
 <p>
   <a href="https://discord.gg/myHM6gB">
       <img src="https://discordapp.com/api/guilds/567300605186670602/embed.png" alt="Discord Server Shield"/>
