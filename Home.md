@@ -16,12 +16,6 @@
 * Twitter: [@Patife_sama](https://twitter.com/Patife_sama)
 * Server de suporte! [Junte-se aqui](https://discord.gg/myHM6gB)
 
-
-## 📝 License
-
-Copyright © 2019 [Patife-sama](https://twitter.com/Patife_sama).<br />
-
-
 ## Comandos
 
 |     nome       | O que faz                     | Moderador                   |
@@ -41,4 +35,8 @@ Copyright © 2019 [Patife-sama](https://twitter.com/Patife_sama).<br />
 |unmute          |`Tirar o mute de alguém do server`|yes|
 |clear          |` Limpar o chat`|yes|
 |instagram           |`Procure 1 perfil do instagram`|no|
+
+## 📝 License
+
+Copyright © 2019 [Patife-sama](https://twitter.com/Patife_sama).<br />
 
