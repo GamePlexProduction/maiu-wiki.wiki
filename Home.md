@@ -1,6 +1,5 @@
 <h1 align="center">Bot Miau</h1>
 <p>
-<iframe src="https://discordapp.com/widget?id=685082827406311427&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
   <a href="https://discord.gg/T2wdS2e">
       <img src="https://discordapp.com/api/guilds/685082827406311427/embed.png" alt="Discord Server Suporte"/>
   </a>
