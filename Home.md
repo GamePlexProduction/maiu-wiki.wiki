@@ -24,17 +24,24 @@
 |botinfo         |`Veja as informações do bot"`  |no             |
 |status          |`veja o status do bot         `|no  |
 |serverinfo      |`Veja as informações do server`|no |
-|profile          |`Veja seu perfil|no|
-|inventory          |`Veja seu inventario`|no|
-|store          |`Abra a loja`|no|
-|weather          |`Mostra o clima em um lugar`|no|
-|kick          |`Kikar alguém do server`|yes|
-|ban          |` Banir alguém do server`|yes|
-|ban          |` Mutar alguém do server`|yes|
-|unban          |`Tirar o ban de alguém do server`|yes|
+|profile         |`Veja seu perfil|no|
+|inventory       |`Veja seu inventario`|no|
+|store           |`Abra a loja`|no|
+|weather         |`Mostra o clima em um lugar`|no|
+|kick            |`Kikar alguém do server`|yes|
+|ban             |` Banir alguém do server`|yes|
+|ban             |` Mutar alguém do server`|yes|
+|unban           |`Tirar o ban de alguém do server`|yes|
 |unmute          |`Tirar o mute de alguém do server`|yes|
-|clear          |` Limpar o chat`|yes|
-|instagram           |`Procure 1 perfil do instagram`|no|
+|clear           |` Limpar o chat`|yes|
+|instagram       |`Procure 1 perfil do instagram`|no|
+|ping            |`Chegue o ping do bot`|no|
+|info            |`veja as informações técnicas do bot´|no|
+|Contato         |`Para entrar em contato`|no|
+|hastebin        |`Carregar código para hastebin`|no|
+|anime           |`Pesquisar um anime`|no|
+|manga           |`Pesquisar um manga`|no|
+
 
 ## 📝 License
 
