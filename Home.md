@@ -1,7 +1,7 @@
 <h1 align="center">Bot Miau</h1>
 <p>
-  <a href="https://discord.gg/myHM6gB">
-      <img src="https://discordapp.com/api/guilds/567300605186670602/embed.png" alt="Discord Server Shield"/>
+  <a href="https://discord.gg/T2wdS2e">
+      <img src="https://discordapp.com/api/guilds/685082827406311427/embed.png" alt="Discord Server Shield"/>
   </a>
   </a>
   <a href="https://twitter.com/Patife_sama">
@@ -14,7 +14,7 @@
 ## Desenvolvedor
 
 * Twitter: [@Patife_sama](https://twitter.com/Patife_sama)
-* Server de suporte! [Junte-se aqui](https://discord.gg/myHM6gB)
+* Server de suporte! [Junte-se aqui](https://discord.gg/T2wdS2e)
 
 ## Comandos
 
