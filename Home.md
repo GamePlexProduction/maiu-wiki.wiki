@@ -1,7 +1,7 @@
 <h1 align="center">Bot Miau</h1>
 <p>
   <a href="https://discord.gg/T2wdS2e">
-      <img src="https://discordapp.com/api/guilds/685082827406311427/embed.png" alt="Discord Server Shield"/>
+      <img src="https://discordapp.com/api/guilds/685082827406311427/embed.png" alt="Discord Server Suporte"/>
   </a>
   </a>
   <a href="https://twitter.com/Patife_sama">
